@@ -8,6 +8,7 @@ public class HerancaTest01 {
     static void main(String[] args) {
         Endereco endereco = new Endereco();
 
+
         endereco.setCep("12332-456");
         endereco.setRua("blabla");
 
