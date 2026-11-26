@@ -8,14 +8,10 @@ public class RuntimeExceptionTest04 {
     static void main(String[] args) {
         try{
             throw new RuntimeException();
-        }catch (ArrayIndexOutOfBoundsException e){
-            System.out.println("Dentro do ArrayIndexOutOfBoundsException");
+        }catch (ArrayIndexOutOfBoundsException | IllegalArgumentException | ArithmeticException e){
+            System.out.println("Dentro do ArrayIndexOutOfBoundsException | IllegalArgumentException | ArithmeticException");
         } catch (IndexOutOfBoundsException e) {
             System.out.println("dentro do IndexOutOfBoundsException");
-        }catch (IllegalArgumentException e){
-            System.out.println("dentro do IllegalArgumentException");
-        }catch (ArithmeticException e ){
-            System.out.println("dentro do ArithmeticException");
         }catch (RuntimeException e) {
             System.out.println("dentro da RuntimeException");
         }
@@ -29,5 +25,4 @@ public class RuntimeExceptionTest04 {
     private static void talvezLanceException() throws SQLException, FileNotFoundException{
 
     }
-
 }
